@@ -19,3 +19,8 @@ For now I have only tested the ambit-android connection recovering the charge %
 
 ## Thanks 
 
+Amazing work in open ambit project, it helps me a lot to understand ambit protocol
+
+[open ambit](http://openambit.org/)
+
+
